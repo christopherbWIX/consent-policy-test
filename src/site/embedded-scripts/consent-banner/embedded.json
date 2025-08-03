@@ -1,0 +1,7 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/embedded-script.json",
+  "id": "2e4828c5-0a50-4d2d-9890-0e59546008a7",
+  "name": "consentBanner",
+  "scriptType": "ESSENTIAL",
+  "placement": "BODY_END"
+}

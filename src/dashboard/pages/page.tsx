@@ -11,6 +11,7 @@ import {
 import '@wix/design-system/styles.global.css';
 import * as Icons from '@wix/wix-ui-icons-common';
 import wixLogo from './wix_logo.svg';
+import { multiply } from '../../backend/test.web';
 
 const Index: FC = () => {
   return (
@@ -22,9 +23,13 @@ const Index: FC = () => {
           actionsBar={
             <Button
               onClick={() => {
+                multiply(3, 4)
+                  .then(result => console.log(result));
+
+                  
                 dashboard.showToast({
                   message: 'Your first toast message!',
-                });
+                })
               }}
               prefixIcon={<Icons.GetStarted />}
             >
