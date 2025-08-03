@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-page.json",
+  "id": "99edf7ea-4cc4-465c-859f-638bd54d97b3",
+  "title": "consentPolicyTest"
+}

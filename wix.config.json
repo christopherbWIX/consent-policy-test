@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/wix-config.json",
+  "appId": "937fb07c-e0b4-4769-8429-0f3d70ec799d",
+  "projectId": "consent-policy-test"
+}
